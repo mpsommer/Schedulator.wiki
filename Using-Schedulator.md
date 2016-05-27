@@ -10,8 +10,8 @@ A DAG config file format looks like this:
 t: 0 100 100 1
 t: 1 200 200 1
 t: 2 200 200 1
-t: 3 122 300 1
-e: 1 3
+t: 3 300 300 1
+e: 1 3 
 e: 0 1
 e: 0 2
 e: 2 3
